@@ -54,6 +54,8 @@ while the reverse transformations are given as:
 
 ![inverse transformation](https://github.com/peteysoft/libmsci/raw/master/images/inverse_transform.gif)
 
+![grid example](https://github.com/peteysoft/libmsci/raw/master/images/grid_example.png)
+
 The velocity field transforms as follows:
 
 ![velocity transformation](https://github.com/peteysoft/libmsci/raw/master/images/velocity_transform.gif)
@@ -71,6 +73,8 @@ representation in the opposite hemisphere:
 ![switch hemispheres](https://github.com/peteysoft/libmsci/raw/master/images/switch_hemi.gif)
 
 Where the subscript _h_ labels the hemisphere.
+
+![global gridding](https://github.com/peteysoft/libmsci/raw/master/images/tracer_coord.png)
 
 ## Contour advection
 
