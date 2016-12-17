@@ -28,7 +28,7 @@ The class of the test point is estimated as follows:
 
 ![difference in conditional probabilities](https://github.com/peteysoft/libmsci/raw/master/images/class.gif)
 
-where {**b**[_i_]} sample the class border and _c_ is the retrieved class. The value of _R_ may be extrapolated to the test point:
+where the set of vectors, {**b**[_i_]}, sample the class border and _c_ is the retrieved class. The value of _R_ may be extrapolated to the test point:
 
 ![difference in conditional probabilities](https://github.com/peteysoft/libmsci/raw/master/images/probability_estimate.gif)
 
