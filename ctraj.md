@@ -118,7 +118,7 @@ differential equation, termed the advection equation:
 
 ![advection equation, Lagrangian coords](https://github.com/peteysoft/libmsci/raw/master/images/Lagrangian_advection.gif)
 
-where _q_ is the tracer field in Lagrangian space, **_x0_**$
+where _q_ is the tracer field in Lagrangian space, _**x**0_
 and _S_ is the source term.
 While _S_ can accomodate other sources,
 such as chemical rates, here we concern ourselves with
