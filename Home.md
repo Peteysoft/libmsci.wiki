@@ -1,5 +1,7 @@
 Welcome to the libmsci wiki!
 
-Read up on the [libAGF](https://github.com/Peteysoft/libmsci/wiki/libAGF) library.
+Read up on the (libAGF) library.
 
 Learn about the [libpetey](libpetey) library.
+
+How to [accelerate your LIBSVM models](Accelerate your LIBSVM models).
