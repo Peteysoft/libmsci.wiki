@@ -1,6 +1,6 @@
 Are you finding that your support vector machines are just too slow? Maybe you've created them with a huge load of training data and there are just too many support vectors to make fast classifications, but you need to classify a large amount of data such as a satellite scene. 
 
-LibAGF now has the cabability to convert your LIBSVM models to _multi-borders_ models. In many cases, these models, which consist of discretely sampled representations of the class borders, are orders of magnitude faster.
+LibAGF now has the capability to convert your [LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvm/) models to _multi-borders_ models. In many cases, the latter models, which consist of discretely sampled representations of the class borders, are orders of magnitude faster.
 
 Suppose you've trained your LIBSVM model with a set of training data called `train.svm`:
 
@@ -14,7 +14,9 @@ You can convert this to a libAGF-compliant, multi-borders model using only a sin
 
 The `-s` switch determines how many border samples to use for each binary classifier, _n_(_n_-1)/2 in total, where _n_ is the number of class labels. So if there are 5 classes, there will be 1000 class borders in total.
 
-Classification can be performed using either the `classify_m` or `classify_s` command:
+Classification can be performed using either the
+[classify_m](https://github.com/peteysoft/libmsci/raw/master/libagf/src/classify_m.cc) or 
+[classify_s](https://github.com/peteysoft/libmsci/raw/master/libagf/src/classify_s.cc) command:
 
 `> classify_m model.agf test.vec results`
 
