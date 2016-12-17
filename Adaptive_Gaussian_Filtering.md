@@ -2,7 +2,7 @@ Consider the following generalization of a k-nearest neighbours scheme:
 
 ![sum of weights](https://github.com/peteysoft/libmsci/raw/master/images/knn_gen.gif)
 
-where **_x_** is a test point, _W_ is a constant, _c_\[_i_\] is the class associated with the _i_th sample and _w_[_i_] is a weight calculated via a filter function or "kernel":
+where **x** is a test point, _W_ is a constant, _c_[_i_] is the class associated with the _i_ th sample and _w_[_i_] is a weight calculated via a filter function or "kernel":
 
 ![kernel function](https://github.com/peteysoft/libmsci/raw/master/images/weights.gif)
 
@@ -20,3 +20,20 @@ The primary advantage of the above over a _k_-nearest-neighbours, is that it gen
 
 ![difference in conditional probabilities](https://github.com/peteysoft/libmsci/raw/master/images/rdef.gif)
 
+where 1 and 2 are the class labels. The border between the two is found by setting this expression to zero. The procedure used is to pick a pair points that straddle the class border and then solve along the line between the two. Analytical derivative are used as an aid to root-finding:
+
+![difference in conditional probabilities](https://github.com/peteysoft/libmsci/raw/master/images/derivs.gif)
+
+The class of the test point is estimated as follows:
+
+![difference in conditional probabilities](https://github.com/peteysoft/libmsci/raw/master/images/class.gif)
+
+where {**b**[_i_]} sample the class border and _c_ is the retrieved class. The value of _R_ may be extrapolated to the test point:
+
+![difference in conditional probabilities](https://github.com/peteysoft/libmsci/raw/master/images/probability_estimate.gif)
+
+This algorithm is robust, general and efficient, yet still supplies knowledge of the probabilities needed to determine the confidence of the estimated classes.
+
+### References ### 
+
+Peter Mills (2012). "Efficient statistical classification of satellite measurements," _International Journal of Remote Sensing_ **32**(21): 6109-6132.
