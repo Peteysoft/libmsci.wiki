@@ -56,6 +56,8 @@ while the reverse transformations are given as:
 
 The velocity field transforms as follows:
 
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/velocity_transform.gif)
+
 where _u_ is the zonal wind and _v_ is the meridional wind.
 To run the simulation over the entire surface of the Earth
 we use two fields, one for the Northern hemisphere and one for the Southern.
@@ -65,6 +67,8 @@ we only check for them at intervals (typical when the field is output).
 For this reason, the velocity fields overlap slightly, as seen in the figure.
 The following transformations convert a coordinate to its equivalent
 representation in the opposite hemisphere:
+
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/switch_hemi.gif)
 
 Where the subscript _h_ labels the hemisphere.
 
@@ -85,15 +89,19 @@ along the curve even as it is stretched in many directions
 at once.
 Rather than use intervals of constant distance, we use fraction of arc:
 
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/constant_curvature.gif)
+
 where _c_ is the radius of curvature and for a Cartesian
 space is calculated as follows:
+
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/curvature.gif)
 
 The path along the curve, _s_, is first approximated as a set of piece-wise
 continous line segments.
 The resulting parametric representation of the contour
 is interpolated using a cubic spline.
 A cubic spline returns a set of second-order
-derivatives with which we can calculate the curvature:
+derivatives with which we can calculate the curvature.
 
 New points are added between pairs of points that trace
 out either too large an arc or too great a distance.
@@ -104,16 +112,21 @@ Likewise, points are removed if they are too close to their neighbour.
 A passive tracer simulation aims to solve the following
 differential equation, termed the advection equation:
 
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/Lagrangian_advection.gif)
+
 where _q_ is the tracer field in Lagrangian space, **_x0_**$
 and _S_ is the source term.
 While _S_ can accomodate other sources,
 such as chemical rates, here we concern ourselves with
 the diffusion term:
 
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/diffusion.gif)
+
 where _D_ is the diffusivity tensor.
 In an Eulerian framework, this becomes:
 
-\includegraphics[width=0.8\textwidth]{semi_Lagrangian.ps}
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/Eulerian_advection.gif)
+
 
 Since, in the absence of diffusion, tracer values are constant
 along the trajectories, we can build a tracer simulation
@@ -122,6 +135,8 @@ The idea is to define an Eulerian grid and
 run back-trajectories from each grid point.
 Values of the tracer for the current field are
 interpolated from the previous field.
+
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/ctraj/doc/semi_Lagrangian.gif)
 
 Because it doesn't matter in what order the trajectories 
 are run (they are independent of the tracer field)
@@ -134,6 +149,8 @@ A mapping from a two-dimensional tracer field
 to a one-dimensional vector must be defined.
 
 Expressing this mathematically:
+
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/tracer_map.gif)
 
 where **_q_**(_t_[_i_]) is the tracer field at the _i_ th
 timestep and _A_ [_i_] is a matrix.
