@@ -40,7 +40,7 @@ where _r_ is defined as follows:
 ![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/radius.gif)
 
 where ![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/theta.gif) is longitude in radians,
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/theta.gif) is latitude in radians,
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/phi.gif) is latitude in radians,
 _R_ is the radius of the Earth
 and _h_ is the pole upon which the transformation is centred:
 
