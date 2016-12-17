@@ -1,10 +1,10 @@
 Consider the following generalization of a k-nearest neighbours scheme: 
 
-![sum of weights](https://github.com/peteysoft/libmsci/tree/master/images/knn_gen.gif)
+![sum of weights](https://github.com/peteysoft/libmsci/raw/master/images/knn_gen.gif)
 
 where **_x_** is a test point, _W_ is a constant, _c_[_i_] is the class associated with the _i_th sample and _w_[_i_] is a weight calculated via a filter function or "kernel":
 
-![kernel function](https://github.com/peteysoft/libmsci/tree/master/images/weights.gif)
+![kernel function](https://github.com/peteysoft/libmsci/raw/master/images/weights.gif)
 
 were _f_ the kernel and sigma is the width of the filter or "bandwidth".
 
@@ -12,7 +12,7 @@ There parameter, _W_, is equivalent to the number of nearest neighbours in a _k_
 
 An obvious choice for _f_ would be a Gaussian:
 
-![Gaussian](https://github.com/peteysoft/libmsci/tree/master/images/Gaussian.gif)
+![Gaussian](https://github.com/peteysoft/libmsci/raw/master/images/Gaussian.gif)
 
 where the upright brackets denote a metric, in this case a Cartesian metric. The width of the Gaussian can be solved for by numerical root-finding.
 
