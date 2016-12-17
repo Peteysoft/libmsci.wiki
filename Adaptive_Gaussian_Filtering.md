@@ -37,3 +37,5 @@ This algorithm is robust, general and efficient, yet still supplies knowledge of
 ### References
 
 Peter Mills (2012). "Efficient statistical classification of satellite measurements," _International Journal of Remote Sensing_ **32**(21): 6109-6132.
+
+Terrel and Scott (1992). "Variable kernel density estimation," _Annals of Statistics_ **20**: 1236-1265
