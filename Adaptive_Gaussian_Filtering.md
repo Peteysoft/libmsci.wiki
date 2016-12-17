@@ -32,7 +32,7 @@ where the set of vectors, {**b**[_i_]}, sample the class border and _c_ is the r
 
 ![difference in conditional probabilities](https://github.com/peteysoft/libmsci/raw/master/images/probability_estimate.gif)
 
-This algorithm is robust, general and efficient, yet still supplies knowledge of the probabilities needed to determine the confidence of the estimated classes.
+This algorithm is robust, general and efficient, yet still supplies knowledge of the conditional probabilities which are useful for gauging the accuracy of estimates in the absence of prior knowledge of the true values.
 
 ### References
 
