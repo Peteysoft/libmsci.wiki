@@ -33,16 +33,26 @@ pole and having relatively little variation in the area of each grid cell.
 The transformations from standard longitude-latitude 
 (constant diameter spherical polar) coodinates are as follows:
 
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/azimuthal_equidistant.gif)
+
 where _r_ is defined as follows:
+
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/radius.gif)
 
 where $\theta$ is longitude in radians,
 $\phi$ is latitude in radians,
 _R_ is the radius of the Earth
 and _h_ is the pole upon which the transformation is centred:
 
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/hemisphere.gif)
+
 The resulting space has the following metric:
 
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/metric.gif)
+
 while the reverse transformations are given as:
+
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/inverse_transform.gif)
 
 The velocity field transforms as follows:
 
