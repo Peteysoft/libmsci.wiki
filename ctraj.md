@@ -33,30 +33,30 @@ pole and having relatively little variation in the area of each grid cell.
 The transformations from standard longitude-latitude 
 (constant diameter spherical polar) coodinates are as follows:
 
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/azimuthal_equidistant.gif)
+![azimuthal equidistant coordinate transformation](https://github.com/peteysoft/libmsci/raw/master/images/azimuthal_equidistant.gif)
 
 where _r_ is defined as follows:
 
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/radius.gif)
+![radius in azimuthal equidistant coords](https://github.com/peteysoft/libmsci/raw/master/images/radius.gif)
 
 where ![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/theta.gif) is longitude in radians,
 ![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/phi.gif) is latitude in radians,
 _R_ is the radius of the Earth
 and _h_ is the pole upon which the transformation is centred:
 
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/hemisphere.gif)
+![hemisphere](https://github.com/peteysoft/libmsci/raw/master/images/hemisphere.gif)
 
 The resulting space has the following metric:
 
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/metric.gif)
+![metric](https://github.com/peteysoft/libmsci/raw/master/images/metric.gif)
 
 while the reverse transformations are given as:
 
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/inverse_transform.gif)
+![inverse transformation](https://github.com/peteysoft/libmsci/raw/master/images/inverse_transform.gif)
 
 The velocity field transforms as follows:
 
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/velocity_transform.gif)
+![velocity transformation](https://github.com/peteysoft/libmsci/raw/master/images/velocity_transform.gif)
 
 where _u_ is the zonal wind and _v_ is the meridional wind.
 To run the simulation over the entire surface of the Earth
@@ -68,7 +68,7 @@ For this reason, the velocity fields overlap slightly, as seen in the figure.
 The following transformations convert a coordinate to its equivalent
 representation in the opposite hemisphere:
 
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/switch_hemi.gif)
+![switch hemispheres](https://github.com/peteysoft/libmsci/raw/master/images/switch_hemi.gif)
 
 Where the subscript _h_ labels the hemisphere.
 
@@ -89,12 +89,12 @@ along the curve even as it is stretched in many directions
 at once.
 Rather than use intervals of constant distance, we use fraction of arc:
 
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/constant_curvature.gif)
+![constant fraction of arc](https://github.com/peteysoft/libmsci/raw/master/images/constant_curvature.gif)
 
 where _c_ is the radius of curvature and for a Cartesian
 space is calculated as follows:
 
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/curvature.gif)
+![curvature](https://github.com/peteysoft/libmsci/raw/master/images/curvature.gif)
 
 The path along the curve, _s_, is first approximated as a set of piece-wise
 continous line segments.
@@ -112,7 +112,7 @@ Likewise, points are removed if they are too close to their neighbour.
 A passive tracer simulation aims to solve the following
 differential equation, termed the advection equation:
 
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/Lagrangian_advection.gif)
+![advection equation, Lagrangian coords](https://github.com/peteysoft/libmsci/raw/master/images/Lagrangian_advection.gif)
 
 where _q_ is the tracer field in Lagrangian space, **_x0_**$
 and _S_ is the source term.
@@ -120,13 +120,12 @@ While _S_ can accomodate other sources,
 such as chemical rates, here we concern ourselves with
 the diffusion term:
 
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/diffusion.gif)
+![diffusion term](https://github.com/peteysoft/libmsci/raw/master/images/diffusion.gif)
 
 where _D_ is the diffusivity tensor.
 In an Eulerian framework, this becomes:
 
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/Eulerian_advection.gif)
-
+![advection equation, Eulerian coords](https://github.com/peteysoft/libmsci/raw/master/images/Eulerian_advection.gif)
 
 Since, in the absence of diffusion, tracer values are constant
 along the trajectories, we can build a tracer simulation
@@ -136,7 +135,7 @@ run back-trajectories from each grid point.
 Values of the tracer for the current field are
 interpolated from the previous field.
 
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/ctraj/doc/semi_Lagrangian.gif)
+![semi-Lagrangian scheme](https://github.com/peteysoft/libmsci/raw/master/ctraj/doc/semi_Lagrangian.gif)
 
 Because it doesn't matter in what order the trajectories 
 are run (they are independent of the tracer field)
@@ -150,7 +149,7 @@ to a one-dimensional vector must be defined.
 
 Expressing this mathematically:
 
-![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/tracer_map.gif)
+![tracer map](https://github.com/peteysoft/libmsci/raw/master/images/tracer_map.gif)
 
 where **_q_**(_t_[_i_]) is the tracer field at the _i_ th
 timestep and _A_ [_i_] is a matrix.
