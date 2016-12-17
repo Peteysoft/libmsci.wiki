@@ -1,4 +1,4 @@
-Consider the following generalization of a k-nearest neighbours scheme: 
+Consider the following generalization of a _k_-nearest neighbours scheme: 
 
 ![sum of weights](https://github.com/peteysoft/libmsci/raw/master/images/knn_gen.gif)
 
