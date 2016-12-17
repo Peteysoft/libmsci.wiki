@@ -2,23 +2,23 @@ Are you finding that your support vector machines are just too slow? Maybe you'v
 
 Suppose you've trained your LIBSVM model with a set of training data called `train.svm`:
 
-`>svm-train train.svm model.svmmod`
+`> svm-train train.svm model.svmmod`
 
 This might take a while...
 
 You can convert this to a libAGF-compliant, multi-borders model using only a single command:
 
-`>svm_accelerate -AM -s 100 model.svmmod train.svm model.agf`
+`> svm_accelerate -AM -s 100 model.svmmod train.svm model.agf`
 
 The `-s` switch determines how many border samples to use for each binary classifier, _n_(_n_-1)/2 in total, where _n_ is the number of class labels. So if there are 5 classes, there will be 1000 class borders in total.
 
 Classification can be performed using either the `classify_m` or `classify_s` command:
 
-`>classify_m model.agf test.vec results`
+`> classify_m model.agf test.vec results`
 
 where `test.vec` contains the test data in binary format. Results are also in binary format. For LIBSVM compliant classification, for both input and output, use the following command:
 
-`>classify_s -AM model.agf test.svm results.svmout`
+`> classify_s -AM model.agf test.svm results.svmout`
 
 where `test.svm` is the test data in LIBSVM format.
 
