@@ -20,7 +20,7 @@ The primary advantage of the above over a _k_-nearest-neighbours, is that it gen
 
 ![difference in conditional probabilities](https://github.com/peteysoft/libmsci/raw/master/images/rdef.gif)
 
-where 1 and 2 are the class labels. The border between the two is found by setting this expression to zero. The procedure used is to pick a pair points that straddle the class border and then solve along the line between the two. Analytical derivative are used as an aid to root-finding:
+where 1 and 2 are the class labels. The border between the two is found by setting this expression to zero. The procedure used is to pick pairs points that straddle the class border and then solve along the lines between the two. Analytical derivative are used as an aid to root-finding:
 
 ![difference in conditional probabilities](https://github.com/peteysoft/libmsci/raw/master/images/derivs.gif)
 
