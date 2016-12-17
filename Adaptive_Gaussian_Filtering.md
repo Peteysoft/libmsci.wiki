@@ -34,6 +34,6 @@ where {**b**[_i_]} sample the class border and _c_ is the retrieved class. The v
 
 This algorithm is robust, general and efficient, yet still supplies knowledge of the probabilities needed to determine the confidence of the estimated classes.
 
-### References ### 
+### References
 
 Peter Mills (2012). "Efficient statistical classification of satellite measurements," _International Journal of Remote Sensing_ **32**(21): 6109-6132.
