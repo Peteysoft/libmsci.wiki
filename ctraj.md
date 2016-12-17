@@ -39,8 +39,8 @@ where _r_ is defined as follows:
 
 ![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/radius.gif)
 
-where $\theta$ is longitude in radians,
-$\phi$ is latitude in radians,
+where ![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/theta.gif) is longitude in radians,
+![trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/theta.gif) is latitude in radians,
 _R_ is the radius of the Earth
 and _h_ is the pole upon which the transformation is centred:
 
@@ -66,7 +66,7 @@ For this reason, the velocity fields overlap slightly, as seen in the figure.
 The following transformations convert a coordinate to its equivalent
 representation in the opposite hemisphere:
 
-Where the subscript $h$ labels the hemisphere.
+Where the subscript _h_ labels the hemisphere.
 
 ## Contour advection
 
@@ -155,8 +155,6 @@ thus the tracer simulation needs only be run once over a given
 period of time.
 
 ## References
-
-\begin{itemize}
 
 D. G. Dritschel (1988). "Contour surgery: A topological reconnection scheme
 for extended integrations using contour dynamics." _Journal of Computational Physics_ **77**: 240-266.
