@@ -3,6 +3,8 @@
 The only thing that CTRAJ does is integrate 
 the following pair of ordinary differential equations:
 
+[trajectory equation](https://github.com/peteysoft/libmsci/raw/master/images/trajectory.gif)
+
 where **_x_**=(x, y) is position, 
 _t_ is time
 and **_v_** = (u, v) is a known velocity field.
