@@ -1,4 +1,4 @@
-Some highlights:
+**Some highlights:**
 
 `supernewton`
 
@@ -7,10 +7,10 @@ One-dimensional root-finding algorithm. Combines the fast convergence of a Newto
 `kselect`
 
 Selects _k_-least members of a list. Four different methods:
-* heap: _n_+_k_ log _k_ time; stores _k_ elements
-* tree: _n_ log _k_ theoretical, _n_ + _k_ log _k_ time actual; stores k elements plus book-keeping
-* quicksort variant: _n_ time; stores all _n_ elements of the list
-* selection: _n_ _k_ time; stores _k_ elements
+* **heap**: _n_+_k_ log _k_ time; stores _k_ elements
+* **tree**: _n_ log _k_ theoretical, _n_ + _k_ log _k_ time actual; stores k elements plus book-keeping
+* **quicksort**: _n_ time; stores all _n_ elements of the list; results not sorted
+* **selection**: _n_ _k_ time; stores _k_ elements; results not sorted
 
 `time_class`
 
