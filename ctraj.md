@@ -103,10 +103,8 @@ space is calculated as follows:
 The path along the curve, _s_, is first approximated as a set of piece-wise
 continous line segments.
 The resulting parametric representation of the contour
-is interpolated using a cubic spline.
-A cubic spline returns a set of second-order
+is interpolated using a cubic spline. This returns a set of second-order
 derivatives with which we can calculate the curvature.
-
 New points are added between pairs of points that trace
 out either too large an arc or too great a distance.
 Likewise, points are removed if they are too close to their neighbour.
