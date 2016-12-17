@@ -24,7 +24,7 @@ Since the velocities are encapsulated in container classes,
 adaptation to a non-gridded format or analytical computation
 of velocities will be quite straightforward.
 However the main purpose of these codes is to advect velocities
-over the surface of the Earth (e.g. output from GCMS, assimilation data,
+over the surface of the Earth (e.g. output from GCMs, assimilation data,
 etc.) thus they must be transformed to a suitable projection.
 We use an azimuthal equidistant projection limited to one hemisphere.
 This has the dual advantage of eliminating the singularity at the
@@ -65,7 +65,7 @@ To run the simulation over the entire surface of the Earth
 we use two fields, one for the Northern hemisphere and one for the Southern.
 These fit together like two halves of an eggshell.
 Since equatorial crossings are relatively rare, 
-we only check for them at intervals (typical when the field is output).
+we only check for them at intervals (typically when the field is output).
 For this reason, the velocity fields overlap slightly, as seen in the figure.
 The following transformations convert a coordinate to its equivalent
 representation in the opposite hemisphere:
@@ -84,8 +84,7 @@ and allowing these to move with the fluid.
 Contour advection is an adaptive method of modelling the
 contours or isolines of a passive tracer.
 It works by following the trajectories from points at intervals along
-the contour.  
-To maintain the integrity of the curve,
+the contour. To maintain the integrity of the curve,
 new points are added or removed as needed.
 
 We want the points to lie at roughly constant intervals
