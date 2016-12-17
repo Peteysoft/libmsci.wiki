@@ -6,7 +6,7 @@ where **x** is a test point, _W_ is a constant, _c_[_i_] is the class associated
 
 ![kernel function](https://github.com/peteysoft/libmsci/raw/master/images/weights.gif)
 
-were _f_ the kernel and sigma is the width of the filter or "bandwidth".
+were _f_ is the kernel and _h_ is the width of the filter or "bandwidth".
 
 There parameter, _W_, is equivalent to the number of nearest neighbours in a _k_-nearest neighbours classifier and is held fixed by varying the bandwidth. This keeps a uniform number of samples within the central region of the kernel.
 
