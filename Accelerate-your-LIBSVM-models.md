@@ -22,4 +22,4 @@ where `test.vec` contains the test data in binary format. Results are also in bi
 
 where `test.svm` is the test data in LIBSVM format.
 
-For more info, executing the commands without any parameters will print out a generous help screen. You can also refer to the libAGF user guide, `libagf_guide.pdf`.
+For more info, executing a command without any parameters will print out a generous help screen. You can also refer to the libAGF user guide, `libagf_guide.pdf`.
