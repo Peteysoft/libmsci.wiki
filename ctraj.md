@@ -177,5 +177,7 @@ period of time.
 D. G. Dritschel (1988). "Contour surgery: A topological reconnection scheme
 for extended integrations using contour dynamics." _Journal of Computational Physics_ **77**: 240-266.
 
+P. Mills (2009). "Isoline retrieval: an optimal sounding method for validation of advected contours." _Computers & Geosciences_ **35**(10): 2020-2031.
+
 W. H. Press, S. A. Teukolsky, W. T. Vetterling, B. P. Flannery, B. P. (1992).
 _Numerical Recipes in C, 2nd Edition_. Cambridge University Press, Cambridge, UK.
