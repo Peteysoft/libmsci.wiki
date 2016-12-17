@@ -1,10 +1,10 @@
-Are you finding that your support vector machines are just too slow? Maybe you've created them with a huge load of training data and there are just too many support vectors to make fast classifications, but you need to classify a large amount of data like a satellite scene. LibAGF now has the ability to convert your LIBSVM models to _multi-borders_ models. In many cases, these models, which consist of discretely sampled representations of the class borders, are orders of magnitude faster.
+Are you finding that your support vector machines are just too slow? Maybe you've created them with a huge load of training data and there are just too many support vectors to make fast classifications, but you need to classify a large amount of data such as a satellite scene. LibAGF now has the ability to convert your LIBSVM models to _multi-borders_ models. In many cases, these models, which consist of discretely sampled representations of the class borders, are orders of magnitude faster.
 
 Suppose you've trained your LIBSVM model with a set of training data called `train.svm`:
 
 `> svm-train train.svm model.svmmod`
 
-This might take a while...
+(This might take a while... )
 
 You can convert this to a libAGF-compliant, multi-borders model using only a single command:
 
