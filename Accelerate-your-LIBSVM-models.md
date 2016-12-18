@@ -15,8 +15,8 @@ You can convert this to a libAGF-compliant, multi-borders model using only a sin
 The `-s` switch determines how many border samples to use for each binary classifier, _n_(_n_-1)/2 in total, where _n_ is the number of class labels. So if there are 5 classes, there will be 1000 class borders in total.
 
 Classification can be performed using either the
-[classify_m](https://github.com/peteysoft/libmsci/raw/master/libagf/src/classify_m.cc) or 
-[classify_s](https://github.com/peteysoft/libmsci/raw/master/libagf/src/classify_s.cc) command:
+[classify_m](https://github.com/peteysoft/libmsci/blob/master/libagf/src/classify_m.cc) or 
+[classify_s](https://github.com/peteysoft/libmsci/blob/master/libagf/src/classify_s.cc) command:
 
 `> classify_m model.agf test.vec results`
 
