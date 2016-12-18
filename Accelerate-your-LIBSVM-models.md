@@ -6,8 +6,6 @@ Suppose you've trained your LIBSVM model with a set of training data called `tra
 
 `> svm-train train.svm model.svmmod`
 
-(This might take a while... )
-
 You can convert this to a libAGF-compliant, multi-borders model using only a single command:
 
 `> svm_accelerate -AM -s 100 model.svmmod train.svm model.agf`
