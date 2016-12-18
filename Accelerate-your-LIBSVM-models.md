@@ -1,4 +1,4 @@
-Are you finding that your [support vector machines (SVMs)](https://en.wikipedia.org/wiki/Support_vector_machine) are just too slow? Maybe you've created them with a huge load of training data and there are just too many support vectors to make fast classifications, but you need to classify a large amount of data such as a satellite scene. 
+Are you finding that your [support vector machines (SVMs)](https://en.wikipedia.org/wiki/Support_vector_machine) are just too slow? Maybe you have a large amount of training data and there are just too many support vectors to make fast classifications, but you need to classify a large number points such as a satellite scene. 
 
 LibAGF now has the capability to convert [LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvm/) models directly to _multi-borders_ models. In certain cases, the latter models, which consist of discretely sampled representations of the class borders, are orders of magnitude faster.
 
