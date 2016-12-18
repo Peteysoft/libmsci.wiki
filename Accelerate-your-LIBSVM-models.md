@@ -2,7 +2,7 @@ Are you finding that your [support vector machines (SVMs)](https://en.wikipedia.
 
 LibAGF now has the capability to convert [LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvm/) models directly to _multi-borders_ models. In certain cases, the latter models, which consist of discretely sampled representations of the class borders, are orders of magnitude faster.
 
-Suppose you've trained your LIBSVM model with a set of training data called `train.svm`:
+Suppose you've trained the LIBSVM model with a set of training data contained in `train.svm`:
 
 `> svm-train train.svm model.svmmod`
 
