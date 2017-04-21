@@ -10,7 +10,7 @@ You can convert this to a libAGF-compliant, multi-borders model using a single c
 
 `> svm_accelerate -AM -s 100 model.svmmod train.svm model.agf`
 
-The `-s` switch determines how many border samples to use for each binary classifier, _n_(_n_-1)/2 in total, where _n_ is the number of class labels. So if there are 5 classes, there will be 1000 class borders in total.
+The `-s` switch determines how many border samples to use for each binary classifier, _n_(_n_-1)/2 in total, where _n_ is the number of class labels. So if there are 5 classes, there will be 1000 border samples in total.
 
 Classification can be performed using either the
 [classify_m](https://github.com/peteysoft/libmsci/blob/master/libagf/src/classify_m.cc) or 
